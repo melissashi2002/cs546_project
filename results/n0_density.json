@@ -1,0 +1,39 @@
+{
+  "longmemeval": {
+    "n_histories": 100,
+    "n_gold_sentences": 132,
+    "history_tokens_mean": 103292,
+    "gold_sentence_tokens_median": 27.0,
+    "median_share_of_turn": 0.402,
+    "median_share_of_round": 0.057,
+    "median_share_of_session": 0.011,
+    "pool_size": 500
+  },
+  "musique_mix_m1": {
+    "n_histories": 50,
+    "n_gold_sentences": 160,
+    "history_tokens_mean": 2388,
+    "gold_sentence_tokens_median": 31.0,
+    "median_share_of_turn": 0.316,
+    "median_share_of_round": 0.316,
+    "median_share_of_session": 0.014
+  },
+  "musique_mix_m2": {
+    "n_histories": 50,
+    "n_gold_sentences": 160,
+    "history_tokens_mean": 4772,
+    "gold_sentence_tokens_median": 31.0,
+    "median_share_of_turn": 0.148,
+    "median_share_of_round": 0.148,
+    "median_share_of_session": 0.007
+  },
+  "musique_mix_m4": {
+    "n_histories": 48,
+    "n_gold_sentences": 155,
+    "history_tokens_mean": 9580,
+    "gold_sentence_tokens_median": 31.0,
+    "median_share_of_turn": 0.071,
+    "median_share_of_round": 0.071,
+    "median_share_of_session": 0.003
+  }
+}

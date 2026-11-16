@@ -1,0 +1,525 @@
+[
+  {
+    "label": "flat dense (reference)",
+    "budget": 512,
+    "method": {
+      "kind": "dense"
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.444,
+        "evidence_recall": 0.576,
+        "full_chain": 0.217,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 493.379,
+        "evidence_recall": 0.682,
+        "full_chain": 0.47,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 491.879,
+        "evidence_recall": 0.591,
+        "full_chain": 0.136,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 492.076,
+        "evidence_recall": 0.455,
+        "full_chain": 0.045,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath drop=0.0",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "drop": 0.0
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.525,
+        "evidence_recall": 0.689,
+        "full_chain": 0.414,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 492.439,
+        "evidence_recall": 0.803,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 490.818,
+        "evidence_recall": 0.692,
+        "full_chain": 0.364,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 494.318,
+        "evidence_recall": 0.572,
+        "full_chain": 0.152,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath drop=0.1",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "drop": 0.1
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.96,
+        "evidence_recall": 0.686,
+        "full_chain": 0.419,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 493.273,
+        "evidence_recall": 0.795,
+        "full_chain": 0.712,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 491.152,
+        "evidence_recall": 0.697,
+        "full_chain": 0.379,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 494.455,
+        "evidence_recall": 0.564,
+        "full_chain": 0.167,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath drop=0.3",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "drop": 0.3
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 493.071,
+        "evidence_recall": 0.662,
+        "full_chain": 0.369,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 494.576,
+        "evidence_recall": 0.773,
+        "full_chain": 0.667,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 491.045,
+        "evidence_recall": 0.672,
+        "full_chain": 0.318,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 493.591,
+        "evidence_recall": 0.542,
+        "full_chain": 0.121,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath drop=0.5",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "drop": 0.5
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 493.631,
+        "evidence_recall": 0.63,
+        "full_chain": 0.318,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 494.879,
+        "evidence_recall": 0.735,
+        "full_chain": 0.591,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 491.803,
+        "evidence_recall": 0.631,
+        "full_chain": 0.258,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 494.212,
+        "evidence_recall": 0.523,
+        "full_chain": 0.106,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath add=0.1",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "add": 0.1
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.793,
+        "evidence_recall": 0.686,
+        "full_chain": 0.414,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 492.167,
+        "evidence_recall": 0.803,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 490.788,
+        "evidence_recall": 0.692,
+        "full_chain": 0.364,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 495.424,
+        "evidence_recall": 0.564,
+        "full_chain": 0.152,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath add=0.3",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "add": 0.3
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 493.768,
+        "evidence_recall": 0.682,
+        "full_chain": 0.409,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 491.742,
+        "evidence_recall": 0.803,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 493.242,
+        "evidence_recall": 0.682,
+        "full_chain": 0.364,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 496.318,
+        "evidence_recall": 0.561,
+        "full_chain": 0.136,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "conpath add=0.5",
+    "budget": 512,
+    "method": {
+      "kind": "conpath",
+      "graph": "oracle",
+      "add": 0.5
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 493.455,
+        "evidence_recall": 0.679,
+        "full_chain": 0.404,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 492.106,
+        "evidence_recall": 0.803,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 493.076,
+        "evidence_recall": 0.682,
+        "full_chain": 0.364,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 495.182,
+        "evidence_recall": 0.553,
+        "full_chain": 0.121,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr drop=0.0",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "drop": 0.0
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.586,
+        "evidence_recall": 0.716,
+        "full_chain": 0.475,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 492.5,
+        "evidence_recall": 0.811,
+        "full_chain": 0.742,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 492.576,
+        "evidence_recall": 0.732,
+        "full_chain": 0.455,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 492.682,
+        "evidence_recall": 0.606,
+        "full_chain": 0.227,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr drop=0.1",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "drop": 0.1
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.929,
+        "evidence_recall": 0.7,
+        "full_chain": 0.449,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 493.242,
+        "evidence_recall": 0.788,
+        "full_chain": 0.712,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 492.667,
+        "evidence_recall": 0.722,
+        "full_chain": 0.424,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 492.879,
+        "evidence_recall": 0.591,
+        "full_chain": 0.212,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr drop=0.3",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "drop": 0.3
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 493.53,
+        "evidence_recall": 0.674,
+        "full_chain": 0.389,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 494.015,
+        "evidence_recall": 0.773,
+        "full_chain": 0.682,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 493.197,
+        "evidence_recall": 0.697,
+        "full_chain": 0.348,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 493.379,
+        "evidence_recall": 0.553,
+        "full_chain": 0.136,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr drop=0.5",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "drop": 0.5
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.939,
+        "evidence_recall": 0.633,
+        "full_chain": 0.333,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 493.303,
+        "evidence_recall": 0.735,
+        "full_chain": 0.606,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 491.5,
+        "evidence_recall": 0.636,
+        "full_chain": 0.258,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 494.015,
+        "evidence_recall": 0.527,
+        "full_chain": 0.136,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr add=0.1",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "add": 0.1
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.667,
+        "evidence_recall": 0.714,
+        "full_chain": 0.47,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 491.576,
+        "evidence_recall": 0.811,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 492.0,
+        "evidence_recall": 0.732,
+        "full_chain": 0.455,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 494.424,
+        "evidence_recall": 0.598,
+        "full_chain": 0.227,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr add=0.3",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "add": 0.3
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.379,
+        "evidence_recall": 0.708,
+        "full_chain": 0.465,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 491.318,
+        "evidence_recall": 0.803,
+        "full_chain": 0.727,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 493.788,
+        "evidence_recall": 0.727,
+        "full_chain": 0.455,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 492.03,
+        "evidence_recall": 0.595,
+        "full_chain": 0.212,
+        "n": 66
+      }
+    }
+  },
+  {
+    "label": "ppr add=0.5",
+    "budget": 512,
+    "method": {
+      "kind": "ppr",
+      "graph": "oracle",
+      "add": 0.5
+    },
+    "summary": {
+      "all": {
+        "context_tokens": 492.328,
+        "evidence_recall": 0.702,
+        "full_chain": 0.47,
+        "n": 198
+      },
+      "2hop": {
+        "context_tokens": 490.636,
+        "evidence_recall": 0.811,
+        "full_chain": 0.742,
+        "n": 66
+      },
+      "3hop": {
+        "context_tokens": 493.318,
+        "evidence_recall": 0.717,
+        "full_chain": 0.455,
+        "n": 66
+      },
+      "4hop": {
+        "context_tokens": 493.03,
+        "evidence_recall": 0.58,
+        "full_chain": 0.212,
+        "n": 66
+      }
+    }
+  }
+]

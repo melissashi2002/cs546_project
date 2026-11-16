@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# datasets: re-download with scripts/download_data.py
+data/
+archive/data/
+# LLM cache
+results/cache/

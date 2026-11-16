@@ -1,0 +1,77 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8226.23it/s]
+  longmemeval: session done
+  longmemeval: round done
+  longmemeval: turn done
+  longmemeval: fixed128 done
+  longmemeval: sentence done
+  mix m=1: round done
+  mix m=1: fixed128 done
+  mix m=1: sentence done
+  mix m=1: oracle done
+  mix m=2: round done
+  mix m=2: fixed128 done
+  mix m=2: sentence done
+  mix m=2: oracle done
+  mix m=4: round done
+  mix m=4: fixed128 done
+  mix m=4: sentence done
+  mix m=4: oracle done
+
+== LongMemEval (n=20) [dense]  evidence recall / precision
+granularity   units           B=512          B=1024          B=2048
+session          49     0.00 / 0.00     0.10 / 0.00     0.15 / 0.00
+round           247     0.17 / 0.01     0.42 / 0.01     0.62 / 0.01
+turn            498     0.70 / 0.04     0.80 / 0.02     0.90 / 0.01
+fixed128       1101     0.63 / 0.04     0.85 / 0.03     1.00 / 0.01
+sentence       5517     0.89 / 0.05     0.94 / 0.03     0.96 / 0.01
+
+== MuSiQue-mix m=1 [dense]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.45 / 0.21     0.60 / 0.14     0.79 / 0.10
+fixed128         27     0.43 / 0.19     0.61 / 0.14     0.81 / 0.10
+sentence        102     0.50 / 0.22     0.68 / 0.16     0.82 / 0.10
+oracle           20     0.45 / 0.21     0.60 / 0.14     0.79 / 0.10
+
+== MuSiQue-mix m=2 [dense]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.28 / 0.16     0.37 / 0.10     0.50 / 0.06
+fixed128         45     0.28 / 0.14     0.44 / 0.11     0.64 / 0.08
+sentence        202     0.48 / 0.21     0.66 / 0.15     0.78 / 0.09
+oracle           40     0.45 / 0.20     0.60 / 0.14     0.75 / 0.10
+
+== MuSiQue-mix m=4 [dense]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.01 / 0.01     0.20 / 0.05     0.37 / 0.04
+fixed128         82     0.25 / 0.14     0.38 / 0.10     0.53 / 0.07
+sentence        407     0.49 / 0.22     0.65 / 0.15     0.78 / 0.09
+oracle           80     0.45 / 0.20     0.58 / 0.14     0.71 / 0.09
+
+== LongMemEval (n=20) [bm25]  evidence recall / precision
+granularity   units           B=512          B=1024          B=2048
+session          49     0.00 / 0.00     0.10 / 0.00     0.15 / 0.00
+round           247     0.17 / 0.01     0.57 / 0.02     0.72 / 0.01
+turn            498     0.80 / 0.04     0.85 / 0.02     0.90 / 0.01
+fixed128       1101     0.78 / 0.04     0.88 / 0.02     0.93 / 0.01
+sentence       5517     0.80 / 0.05     0.82 / 0.02     0.87 / 0.01
+
+== MuSiQue-mix m=1 [bm25]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.36 / 0.18     0.44 / 0.11     0.61 / 0.07
+fixed128         27     0.35 / 0.18     0.48 / 0.12     0.62 / 0.08
+sentence        102     0.34 / 0.16     0.48 / 0.12     0.60 / 0.08
+oracle           20     0.36 / 0.18     0.44 / 0.11     0.61 / 0.07
+
+== MuSiQue-mix m=2 [bm25]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.23 / 0.13     0.33 / 0.09     0.45 / 0.05
+fixed128         45     0.30 / 0.14     0.37 / 0.09     0.55 / 0.07
+sentence        202     0.32 / 0.15     0.44 / 0.11     0.57 / 0.07
+oracle           40     0.34 / 0.17     0.43 / 0.11     0.61 / 0.07
+
+== MuSiQue-mix m=4 [bm25]  evidence recall / precision
+granularity   units           B=256           B=512          B=1024
+round            20     0.01 / 0.01     0.18 / 0.06     0.33 / 0.04
+fixed128         82     0.28 / 0.15     0.39 / 0.10     0.45 / 0.06
+sentence        407     0.32 / 0.14     0.43 / 0.11     0.55 / 0.07
+oracle           80     0.35 / 0.18     0.44 / 0.11     0.61 / 0.07
