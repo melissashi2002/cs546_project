@@ -1,0 +1,27 @@
+
+== nodes=round  (MuSiQue-mix m=2, 50 questions, nodes/history 20)
+edges   gold  recall   prec  shortlist  edges/node
+sim       82    0.18   0.18       0.67        0.95
+llm       82    0.09   0.22       0.67        0.21
+selection              B=256           B=512          B=1024   (all-hop hit / evidence recall)
+plain            0.00 / 0.21     0.06 / 0.37     0.16 / 0.47
+deps:sim         0.00 / 0.21     0.06 / 0.33     0.04 / 0.42
+deps:llm         0.00 / 0.21     0.04 / 0.35     0.16 / 0.46
+
+== nodes=oracle  (MuSiQue-mix m=2, 50 questions, nodes/history 40)
+edges   gold  recall   prec  shortlist  edges/node
+sim       82    0.27   0.27       0.78        0.97
+llm       82    0.16   0.25       0.78        0.31
+selection              B=256           B=512          B=1024   (all-hop hit / evidence recall)
+plain            0.10 / 0.45     0.20 / 0.60     0.48 / 0.75
+deps:sim         0.04 / 0.37     0.16 / 0.53     0.46 / 0.73
+deps:llm         0.10 / 0.44     0.18 / 0.57     0.44 / 0.74
+
+== nodes=llm  (MuSiQue-mix m=2, 50 questions, nodes/history 106)
+edges   gold  recall   prec  shortlist  edges/node
+sim       82    0.30   0.14       0.76        0.99
+llm       82    0.22   0.15       0.76        0.52
+selection              B=256           B=512          B=1024   (all-hop hit / evidence recall)
+plain            0.10 / 0.45     0.18 / 0.56     0.44 / 0.74
+deps:sim         0.08 / 0.44     0.18 / 0.54     0.40 / 0.73
+deps:llm         0.10 / 0.44     0.12 / 0.51     0.36 / 0.70

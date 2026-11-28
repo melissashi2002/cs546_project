@@ -1,9 +1,12 @@
-"""Download MuSiQue (validation) and LongMemEval-S into data/."""
+"""Download MuSiQue (validation) and LongMemEval-S (cleaned) into data/, shared by all parts.
+
+    .venv/bin/python download_data.py
+"""
 import json
 import shutil
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(__file__).resolve().parent / "data"
 
 
 def musique():

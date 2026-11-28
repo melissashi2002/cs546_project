@@ -19,8 +19,8 @@ from pathlib import Path
 
 import tiktoken
 
-ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+ROOT = Path(__file__).resolve().parent.parent          # part1_node_representation/
+DATA = ROOT.parent / "data"                            # shared by all parts (download_data.py)
 RESULTS = ROOT / "results"
 ENC = tiktoken.get_encoding("cl100k_base")
 

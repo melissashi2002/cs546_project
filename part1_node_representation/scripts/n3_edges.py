@@ -30,6 +30,7 @@ def main():
     ap.add_argument("--m", type=int, default=2)
     ap.add_argument("--groups", type=int, default=8)
     ap.add_argument("--nodes", default="round,oracle,llm")
+    ap.add_argument("--tag", default="", help="suffix for the result files, e.g. full -> n3_edges_m2_full")
     ap.add_argument("--budgets", type=int, nargs="+", default=[256, 512, 1024])
     args = ap.parse_args()
 
@@ -94,8 +95,9 @@ def main():
             log(f"{k:<12}" + "".join(f"{x['all_hit']:>9.2f} / {x['evidence_recall']:.2f}" for x in r))
 
     res["config"] = vars(args) | {"model": llm.model}
-    (RESULTS / f"n3_edges_m{args.m}.json").write_text(json.dumps(res, indent=2))
-    (RESULTS / f"n3_edges_m{args.m}.log").write_text("\n".join(lines) + "\n")
+    name = f"n3_edges_m{args.m}" + (f"_{args.tag}" if args.tag else "")
+    (RESULTS / f"{name}.json").write_text(json.dumps(res, indent=2))
+    (RESULTS / f"{name}.log").write_text("\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":

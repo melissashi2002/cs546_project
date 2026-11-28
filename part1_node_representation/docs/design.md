@@ -182,40 +182,54 @@ because the tuned value was not found (fixed in `scripts/n1_granularity.py`).
 **Caveats:** ~50 questions per cell, so QA differences of ~.05 are within noise (no significance test yet). Absolute
 QA is low because MuSiQue is hard multi-hop and the model is a 4-bit 7B. Single run, single model.
 
-## 6.7 N3: prerequisite edges (pilot)
+## 6.7 N3: prerequisite edges
 
-MuSiQue-mix m=2, 5 histories / 10 questions, 17 gold prerequisite edges (from the question decompositions).
-Candidate parents = the 6 most similar earlier nodes. *sim* links each node to its most similar earlier node; *llm*
-lets the LLM pick the true prerequisites among the 6 candidates.
+MuSiQue-mix m=2, 25 histories / 50 questions, 82 gold prerequisite edges (from the question decompositions);
+`results/n3_edges_m2_full.*`. Candidate parents = the 6 most similar earlier nodes. *sim* links each node to its most
+similar earlier node; *llm* lets the LLM (Qwen2.5-7B-Instruct-AWQ) pick the true prerequisites among the 6 candidates.
+An earlier 10-question pilot (17 edges) is in `results/n3_edges_m2.*`; it is superseded by this run (see the note
+at the end).
 
-| Nodes | Edges | Recall | Precision | Shortlist recall | Edges per node |
-|---|---|---|---|---|---|
-| round (G1) | sim | .18 | .18 | .59 | 0.95 |
-| round (G1) | llm | .18 | **.60** | .59 | 0.12 |
-| oracle block | sim | .35 | .35 | .71 | 0.97 |
-| oracle block | llm | .35 | .38 | .71 | 0.51 |
-| LLM span (G4) | sim | **.41** | .16 | **.76** | 0.99 |
-| LLM span (G4) | llm | .29 | .15 | **.76** | 0.71 |
+| Nodes | Edges | Recall | Precision | Shortlist recall | Edges per node | LLM cost |
+|---|---|---|---|---|---|---|
+| round (G1) | sim | .18 | .18 | .67 | 0.95 | |
+| round (G1) | llm | .09 | .22 | .67 | 0.21 | 475 calls, 552k tokens |
+| oracle block | sim | .27 | **.27** | **.78** | 0.97 | |
+| oracle block | llm | .16 | .25 | **.78** | 0.31 | 975 calls, 884k tokens |
+| LLM span (G4) | sim | **.30** | .14 | .76 | 0.99 | |
+| LLM span (G4) | llm | .22 | .15 | .76 | 0.52 | 2,619 calls, 1.24M tokens |
 
-All-hop hit / evidence recall when each selected node also brings its parents ("deps"), B = 512:
+All-hop hit / evidence recall when each selected node also brings its parents ("deps"):
 
-| Nodes | plain | deps:sim | deps:llm |
-|---|---|---|---|
-| round | .00 / .36 | .00 / .27 | .00 / .36 |
-| oracle | .30 / .71 | .40 / .71 | .30 / .71 |
-| LLM span | .30 / .68 | .40 / .71 | .30 / .68 |
+| Nodes | Selection | B=256 | B=512 | B=1024 |
+|---|---|---|---|---|
+| round | plain | .00 / .21 | .06 / **.37** | .16 / **.47** |
+| round | deps:sim | .00 / .21 | .06 / .33 | .04 / .42 |
+| round | deps:llm | .00 / .21 | .04 / .35 | .16 / .46 |
+| oracle | plain | .10 / **.45** | .20 / **.60** | .48 / **.75** |
+| oracle | deps:sim | .04 / .37 | .16 / .53 | .46 / .73 |
+| oracle | deps:llm | .10 / .44 | .18 / .57 | .44 / .74 |
+| LLM span | plain | .10 / **.45** | .18 / **.56** | .44 / **.74** |
+| LLM span | deps:sim | .08 / .44 | .18 / .54 | .40 / .73 |
+| LLM span | deps:llm | .10 / .44 | .12 / .51 | .36 / .70 |
 
-**Findings (pilot, n = 17 edges, so differences of ~.1 are one or two edges)**
-1. **Many true prerequisites do not look like their dependents.** Even with 6 candidates, 24–41% of true parents are
+**Findings (n = 82 edges)**
+1. **Many true prerequisites do not look like their dependents.** Even with 6 candidates, 22–33% of true parents are
    never in the similarity shortlist, which caps recall for any similarity-seeded method. This supports moving
-   beyond similarity for ancestor retrieval (point 2).
-2. **Finer nodes make prerequisites easier to find:** shortlist recall .59 (round) → .71 (oracle) → .76 (LLM span),
-   and similarity-edge recall .18 → .35 → .41. Round nodes mix topics, so their links are only partly relevant.
-3. **LLM-verified edges are much sparser than similarity links** (0.12–0.71 vs. ~1 edge per node). On round nodes they
-   are 3× more precise at the same recall (.60 vs .18); on finer nodes precision is similar and recall can drop
-   (.41 → .29 on LLM spans).
-4. **Adding parents to the context gives no reliable gain at this sample size** (±.1 all-hop hit); on round nodes
-   it hurts because each parent costs a whole round of budget.
+   beyond similarity for ancestor retrieval (part 2).
+2. **Finer nodes make prerequisites easier to find:** shortlist recall .67 (round) → .78 (oracle) / .76 (LLM span),
+   and similarity-edge recall .18 → .27 / .30. Round nodes mix topics, so their links are only partly relevant.
+3. **LLM verification does not produce better edges with a 7B model.** It keeps only 0.2–0.5 edges per node and
+   loses a third to a half of the recall (.18 → .09, .27 → .16, .30 → .22) for no real precision gain (±.04).
+   The model often rejects true prerequisites that it sees among the candidates.
+4. **Adding parents to the context never helps here.** At every budget and node type, plain selection is equal or
+   better: each parent takes budget from a directly relevant node, and with edge precision ≤ .27 most added parents
+   are not evidence. Dependency expansion only pays off with high-precision edges, consistent with part 2 where the
+   oracle graph helps and noisy graphs help little.
+
+*Pilot vs. full run.* The pilot's headline (LLM edges 3× more precise than similarity on round nodes, .60 vs .18) and
+its small deps gains (+.1 all-hop on finer nodes) came from 17 edges and do not hold on 82 edges; findings 1 and 2
+hold in both.
 
 ## 6.8 LongMemEval-S (turn-level gold, no LLM segmentation)
 
@@ -279,4 +293,4 @@ The sentence-level advantage comes from the question types that need several fac
 | `scripts/n0_density.py` | N0 | ✅ |
 | `scripts/n1_granularity.py` | N1, G4–G6, N2, QA | ✅ code; full LLM run pending |
 | `scripts/n1b_segmentation.py` | N1b segmentation quality | ✅ code; full LLM run pending |
-| `scripts/n3_edges.py` | N3 | ✅ code; full LLM run pending |
+| `scripts/n3_edges.py` | N3 | ✅ (50 questions, Colab) |

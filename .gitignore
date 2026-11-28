@@ -6,6 +6,6 @@ __pycache__/
 data/
 archive/data/
 # LLM cache
-results/cache/
+**/results/cache/
 # downloaded result bundles
 *.zip
