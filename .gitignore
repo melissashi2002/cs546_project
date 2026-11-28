@@ -7,3 +7,5 @@ data/
 archive/data/
 # LLM cache
 results/cache/
+# downloaded result bundles
+*.zip

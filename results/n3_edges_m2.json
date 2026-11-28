@@ -1,0 +1,214 @@
+{
+  "round": {
+    "edges": {
+      "sim": {
+        "gold_edges": 17,
+        "recall": 0.17647058823529413,
+        "shortlist_recall": 0.5882352941176471,
+        "precision": 0.17647058823529413,
+        "edges_per_node": 0.95
+      },
+      "llm": {
+        "gold_edges": 17,
+        "recall": 0.17647058823529413,
+        "shortlist_recall": 0.5882352941176471,
+        "precision": 0.6,
+        "edges_per_node": 0.12
+      }
+    },
+    "retrieval": {
+      "plain|256": {
+        "evidence_recall": 0.187,
+        "all_hit": 0.0,
+        "precision": 0.085
+      },
+      "deps:sim|256": {
+        "evidence_recall": 0.187,
+        "all_hit": 0.0,
+        "precision": 0.085
+      },
+      "deps:llm|256": {
+        "evidence_recall": 0.187,
+        "all_hit": 0.0,
+        "precision": 0.085
+      },
+      "plain|512": {
+        "evidence_recall": 0.357,
+        "all_hit": 0.0,
+        "precision": 0.094
+      },
+      "deps:sim|512": {
+        "evidence_recall": 0.273,
+        "all_hit": 0.0,
+        "precision": 0.058
+      },
+      "deps:llm|512": {
+        "evidence_recall": 0.357,
+        "all_hit": 0.0,
+        "precision": 0.095
+      },
+      "plain|1024": {
+        "evidence_recall": 0.51,
+        "all_hit": 0.2,
+        "precision": 0.057
+      },
+      "deps:sim|1024": {
+        "evidence_recall": 0.39,
+        "all_hit": 0.0,
+        "precision": 0.053
+      },
+      "deps:llm|1024": {
+        "evidence_recall": 0.49,
+        "all_hit": 0.2,
+        "precision": 0.053
+      }
+    },
+    "llm_edge_tokens": 109197,
+    "llm_edge_calls": 95
+  },
+  "oracle": {
+    "edges": {
+      "sim": {
+        "gold_edges": 17,
+        "recall": 0.35294117647058826,
+        "shortlist_recall": 0.7058823529411765,
+        "precision": 0.35294117647058826,
+        "edges_per_node": 0.975
+      },
+      "llm": {
+        "gold_edges": 17,
+        "recall": 0.35294117647058826,
+        "shortlist_recall": 0.7058823529411765,
+        "precision": 0.375,
+        "edges_per_node": 0.51
+      }
+    },
+    "retrieval": {
+      "plain|256": {
+        "evidence_recall": 0.523,
+        "all_hit": 0.1,
+        "precision": 0.277
+      },
+      "deps:sim|256": {
+        "evidence_recall": 0.42,
+        "all_hit": 0.0,
+        "precision": 0.216
+      },
+      "deps:llm|256": {
+        "evidence_recall": 0.523,
+        "all_hit": 0.1,
+        "precision": 0.273
+      },
+      "plain|512": {
+        "evidence_recall": 0.71,
+        "all_hit": 0.3,
+        "precision": 0.164
+      },
+      "deps:sim|512": {
+        "evidence_recall": 0.71,
+        "all_hit": 0.4,
+        "precision": 0.177
+      },
+      "deps:llm|512": {
+        "evidence_recall": 0.71,
+        "all_hit": 0.3,
+        "precision": 0.165
+      },
+      "plain|1024": {
+        "evidence_recall": 0.817,
+        "all_hit": 0.6,
+        "precision": 0.092
+      },
+      "deps:sim|1024": {
+        "evidence_recall": 0.81,
+        "all_hit": 0.6,
+        "precision": 0.093
+      },
+      "deps:llm|1024": {
+        "evidence_recall": 0.777,
+        "all_hit": 0.5,
+        "precision": 0.086
+      }
+    },
+    "llm_edge_tokens": 167390,
+    "llm_edge_calls": 195
+  },
+  "llm": {
+    "edges": {
+      "sim": {
+        "gold_edges": 17,
+        "recall": 0.4117647058823529,
+        "shortlist_recall": 0.7647058823529411,
+        "precision": 0.15789473684210525,
+        "edges_per_node": 0.9910873440285205
+      },
+      "llm": {
+        "gold_edges": 17,
+        "recall": 0.29411764705882354,
+        "shortlist_recall": 0.7647058823529411,
+        "precision": 0.15384615384615385,
+        "edges_per_node": 0.7094474153297683
+      }
+    },
+    "retrieval": {
+      "plain|256": {
+        "evidence_recall": 0.537,
+        "all_hit": 0.1,
+        "precision": 0.254
+      },
+      "deps:sim|256": {
+        "evidence_recall": 0.607,
+        "all_hit": 0.2,
+        "precision": 0.271
+      },
+      "deps:llm|256": {
+        "evidence_recall": 0.607,
+        "all_hit": 0.2,
+        "precision": 0.275
+      },
+      "plain|512": {
+        "evidence_recall": 0.677,
+        "all_hit": 0.3,
+        "precision": 0.156
+      },
+      "deps:sim|512": {
+        "evidence_recall": 0.71,
+        "all_hit": 0.4,
+        "precision": 0.162
+      },
+      "deps:llm|512": {
+        "evidence_recall": 0.677,
+        "all_hit": 0.3,
+        "precision": 0.15
+      },
+      "plain|1024": {
+        "evidence_recall": 0.777,
+        "all_hit": 0.5,
+        "precision": 0.083
+      },
+      "deps:sim|1024": {
+        "evidence_recall": 0.81,
+        "all_hit": 0.6,
+        "precision": 0.09
+      },
+      "deps:llm|1024": {
+        "evidence_recall": 0.777,
+        "all_hit": 0.4,
+        "precision": 0.084
+      }
+    },
+    "llm_edge_tokens": 254649,
+    "llm_edge_calls": 556
+  },
+  "config": {
+    "m": 2,
+    "groups": 5,
+    "nodes": "round,oracle,llm",
+    "budgets": [
+      256,
+      512,
+      1024
+    ],
+    "model": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  }
+}
