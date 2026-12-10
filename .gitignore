@@ -9,3 +9,5 @@ archive/data/
 **/results/cache/
 # downloaded result bundles
 *.zip
+# report source (kept on Overleaf, not on GitHub)
+docs/report/
