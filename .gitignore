@@ -11,3 +11,16 @@ archive/data/
 *.zip
 # report source (kept on Overleaf, not on GitHub)
 docs/report/
+# LaTeX / Overleaf sources and build files (the report lives on Overleaf)
+*.tex
+*.bib
+*.sty
+*.bst
+*.cls
+*.aux
+*.bbl
+*.blg
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk

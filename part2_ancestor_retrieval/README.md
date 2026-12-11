@@ -2,7 +2,7 @@
 
 Retrieve the evidence a query needs by following dependency edges in the memory graph (personalized PageRank,
 spreading activation, bounded traversal), compared with flat retrieval and full ancestry at matched token budgets,
-on MuSiQue (200 questions, 2/3/4 hops, 20 paragraphs each).
+on MuSiQue (198 questions, 66 each of 2/3/4 hops, 20 paragraphs each).
 
 Design, results and findings: [docs/design.md](docs/design.md).
 
@@ -17,7 +17,7 @@ conpath/          the code (source of truth)
   metrics.py      evidence recall, full-chain coverage, EM / F1
   run.py          evaluation loop, graph report, results + log writer
 scripts/          e0_diagnostics (dependency gap), e1_context (main comparison), e2_ablation, e3_noise
-splits/           the fixed 200-question sample
+splits/           the fixed 198-question sample (named dev200: 200 // 3 = 66 per hop count)
 notebooks/
   for_colab.ipynb runs the LLM steps (QA, LLM-built graph) on a Colab GPU; it embeds copies of conpath/,
                   scripts/common.py, scripts/e1_context.py and the split, so edit the .py files, not the notebook

@@ -162,7 +162,8 @@ a disjoint dev split)
 | LLM span → round (G6) | .34 (.20) | .25 (.12) | .25 (.15) |
 
 TextTiling rows come from a rerun with the tuned depth (0.6); the first run had used the untuned default (0.12)
-because the tuned value was not found (fixed in `scripts/n1_granularity.py`).
+because the tuned value was not found (fixed in `scripts/n1_granularity.py`). The committed
+`results/n1_granularity_mix_llm.{json,log}` are from the rerun; only the TextTiling rows changed.
 
 **Findings**
 1. **Whole-round nodes break down as topics mix.** Recall falls .60 → .37 → .19 from m=1 to m=4, and QA F1 is the
@@ -291,6 +292,6 @@ The sentence-level advantage comes from the question types that need several fac
 | `noderep/metrics.py` | Span-level evidence recall / token recall / all-hit / precision; QA EM/F1 | ✅ |
 | `noderep/experiment.py` | Shared runner: segmentation × selection × budget, per-type breakdown, cost | ✅ |
 | `scripts/n0_density.py` | N0 | ✅ |
-| `scripts/n1_granularity.py` | N1, G4–G6, N2, QA | ✅ code; full LLM run pending |
-| `scripts/n1b_segmentation.py` | N1b segmentation quality | ✅ code; full LLM run pending |
+| `scripts/n1_granularity.py` | N1, G4–G6, N2, QA | ✅ (MuSiQue-mix with the LLM; LongMemEval rule-based only) |
+| `scripts/n1b_segmentation.py` | N1b segmentation quality | ✅ (20 histories per m, Colab) |
 | `scripts/n3_edges.py` | N3 | ✅ (50 questions, Colab) |

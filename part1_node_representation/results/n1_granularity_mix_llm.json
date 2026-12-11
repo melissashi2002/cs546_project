@@ -11,7 +11,7 @@
     "qa_budget": null,
     "no_bm25": false,
     "tag": "mix_llm",
-    "texttile_depth": 0.12,
+    "texttile_depth": 0.6,
     "model": "Qwen/Qwen2.5-7B-Instruct-AWQ"
   },
   "musique_mix_m1": {
@@ -167,53 +167,53 @@
         "n": 50
       },
       "texttile|dense|256": {
-        "evidence_recall": 0.485,
-        "token_recall": 0.483,
-        "all_hit": 0.16,
-        "precision": 0.232,
-        "tokens": 254.84,
+        "evidence_recall": 0.445,
+        "token_recall": 0.436,
+        "all_hit": 0.1,
+        "precision": 0.204,
+        "tokens": 236.66,
         "n": 50
       },
       "texttile|dense|512": {
-        "evidence_recall": 0.578,
-        "token_recall": 0.603,
+        "evidence_recall": 0.596,
+        "token_recall": 0.605,
         "all_hit": 0.2,
-        "precision": 0.139,
-        "tokens": 510.92,
-        "em": 0.1,
-        "f1": 0.24,
+        "precision": 0.142,
+        "tokens": 494.12,
+        "em": 0.18,
+        "f1": 0.292,
         "n": 50
       },
       "texttile|dense|1024": {
-        "evidence_recall": 0.823,
-        "token_recall": 0.839,
-        "all_hit": 0.5,
-        "precision": 0.099,
-        "tokens": 1022.72,
+        "evidence_recall": 0.792,
+        "token_recall": 0.807,
+        "all_hit": 0.54,
+        "precision": 0.101,
+        "tokens": 1001.72,
         "n": 50
       },
       "texttile|bm25|256": {
-        "evidence_recall": 0.386,
-        "token_recall": 0.4,
+        "evidence_recall": 0.362,
+        "token_recall": 0.381,
         "all_hit": 0.08,
-        "precision": 0.186,
-        "tokens": 255.22,
+        "precision": 0.178,
+        "tokens": 240.56,
         "n": 50
       },
       "texttile|bm25|512": {
-        "evidence_recall": 0.469,
-        "token_recall": 0.493,
-        "all_hit": 0.14,
-        "precision": 0.12,
-        "tokens": 511.14,
+        "evidence_recall": 0.451,
+        "token_recall": 0.465,
+        "all_hit": 0.1,
+        "precision": 0.112,
+        "tokens": 498.28,
         "n": 50
       },
       "texttile|bm25|1024": {
-        "evidence_recall": 0.643,
-        "token_recall": 0.654,
-        "all_hit": 0.28,
-        "precision": 0.081,
-        "tokens": 1022.88,
+        "evidence_recall": 0.593,
+        "token_recall": 0.6,
+        "all_hit": 0.3,
+        "precision": 0.073,
+        "tokens": 1006.22,
         "n": 50
       },
       "oracle|dense|256": {
@@ -498,11 +498,11 @@
       },
       "texttile": {
         "histories": 50,
-        "nodes": 3147,
+        "nodes": 1035,
         "history_tokens": 119413,
         "llm_calls": 0,
         "llm_tokens": 0,
-        "nodes_per_history": 62.94,
+        "nodes_per_history": 20.7,
         "llm_tokens_per_1k_history": 0.0
       },
       "oracle": {
@@ -705,53 +705,53 @@
         "n": 50
       },
       "texttile|dense|256": {
-        "evidence_recall": 0.436,
-        "token_recall": 0.432,
-        "all_hit": 0.12,
-        "precision": 0.207,
-        "tokens": 255.6,
+        "evidence_recall": 0.379,
+        "token_recall": 0.377,
+        "all_hit": 0.08,
+        "precision": 0.171,
+        "tokens": 250.1,
         "n": 50
       },
       "texttile|dense|512": {
-        "evidence_recall": 0.58,
-        "token_recall": 0.596,
-        "all_hit": 0.2,
-        "precision": 0.142,
-        "tokens": 511.46,
-        "em": 0.16,
-        "f1": 0.29,
+        "evidence_recall": 0.492,
+        "token_recall": 0.499,
+        "all_hit": 0.14,
+        "precision": 0.117,
+        "tokens": 504.08,
+        "em": 0.14,
+        "f1": 0.243,
         "n": 50
       },
       "texttile|dense|1024": {
-        "evidence_recall": 0.755,
-        "token_recall": 0.768,
-        "all_hit": 0.44,
-        "precision": 0.09,
-        "tokens": 1023.4,
+        "evidence_recall": 0.649,
+        "token_recall": 0.657,
+        "all_hit": 0.34,
+        "precision": 0.08,
+        "tokens": 1018.44,
         "n": 50
       },
       "texttile|bm25|256": {
-        "evidence_recall": 0.326,
-        "token_recall": 0.325,
-        "all_hit": 0.08,
-        "precision": 0.146,
-        "tokens": 255.48,
+        "evidence_recall": 0.277,
+        "token_recall": 0.285,
+        "all_hit": 0.04,
+        "precision": 0.126,
+        "tokens": 250.52,
         "n": 50
       },
       "texttile|bm25|512": {
-        "evidence_recall": 0.427,
-        "token_recall": 0.428,
-        "all_hit": 0.12,
-        "precision": 0.1,
-        "tokens": 511.7,
+        "evidence_recall": 0.405,
+        "token_recall": 0.423,
+        "all_hit": 0.08,
+        "precision": 0.098,
+        "tokens": 505.34,
         "n": 50
       },
       "texttile|bm25|1024": {
-        "evidence_recall": 0.604,
-        "token_recall": 0.608,
-        "all_hit": 0.3,
-        "precision": 0.071,
-        "tokens": 1023.56,
+        "evidence_recall": 0.525,
+        "token_recall": 0.531,
+        "all_hit": 0.22,
+        "precision": 0.062,
+        "tokens": 1018.0,
         "n": 50
       },
       "oracle|dense|256": {
@@ -1036,11 +1036,11 @@
       },
       "texttile": {
         "histories": 25,
-        "nodes": 3775,
+        "nodes": 1010,
         "history_tokens": 119289,
         "llm_calls": 0,
         "llm_tokens": 0,
-        "nodes_per_history": 151.0,
+        "nodes_per_history": 40.4,
         "llm_tokens_per_1k_history": 0.0
       },
       "oracle": {
@@ -1243,53 +1243,53 @@
         "n": 48
       },
       "texttile|dense|256": {
-        "evidence_recall": 0.448,
-        "token_recall": 0.458,
-        "all_hit": 0.167,
-        "precision": 0.209,
-        "tokens": 255.75,
+        "evidence_recall": 0.385,
+        "token_recall": 0.391,
+        "all_hit": 0.083,
+        "precision": 0.169,
+        "tokens": 255.312,
         "n": 48
       },
       "texttile|dense|512": {
-        "evidence_recall": 0.609,
-        "token_recall": 0.637,
-        "all_hit": 0.229,
-        "precision": 0.146,
-        "tokens": 511.708,
-        "em": 0.125,
-        "f1": 0.233,
+        "evidence_recall": 0.521,
+        "token_recall": 0.547,
+        "all_hit": 0.167,
+        "precision": 0.121,
+        "tokens": 511.188,
+        "em": 0.229,
+        "f1": 0.311,
         "n": 48
       },
       "texttile|dense|1024": {
-        "evidence_recall": 0.76,
-        "token_recall": 0.782,
-        "all_hit": 0.438,
-        "precision": 0.09,
-        "tokens": 1023.771,
+        "evidence_recall": 0.658,
+        "token_recall": 0.683,
+        "all_hit": 0.333,
+        "precision": 0.081,
+        "tokens": 1022.812,
         "n": 48
       },
       "texttile|bm25|256": {
         "evidence_recall": 0.323,
-        "token_recall": 0.326,
-        "all_hit": 0.083,
-        "precision": 0.145,
-        "tokens": 255.771,
+        "token_recall": 0.346,
+        "all_hit": 0.042,
+        "precision": 0.147,
+        "tokens": 255.125,
         "n": 48
       },
       "texttile|bm25|512": {
-        "evidence_recall": 0.451,
-        "token_recall": 0.462,
-        "all_hit": 0.146,
-        "precision": 0.102,
-        "tokens": 511.75,
+        "evidence_recall": 0.436,
+        "token_recall": 0.468,
+        "all_hit": 0.125,
+        "precision": 0.104,
+        "tokens": 511.229,
         "n": 48
       },
       "texttile|bm25|1024": {
-        "evidence_recall": 0.567,
-        "token_recall": 0.588,
-        "all_hit": 0.271,
-        "precision": 0.067,
-        "tokens": 1023.625,
+        "evidence_recall": 0.54,
+        "token_recall": 0.559,
+        "all_hit": 0.229,
+        "precision": 0.065,
+        "tokens": 1023.208,
         "n": 48
       },
       "oracle|dense|256": {
@@ -1574,11 +1574,11 @@
       },
       "texttile": {
         "histories": 12,
-        "nodes": 4090,
+        "nodes": 1267,
         "history_tokens": 114956,
         "llm_calls": 0,
         "llm_tokens": 0,
-        "nodes_per_history": 340.8333333333333,
+        "nodes_per_history": 105.58333333333333,
         "llm_tokens_per_1k_history": 0.0
       },
       "oracle": {
@@ -1631,8 +1631,8 @@
   "llm_usage": {
     "qa": {
       "calls": 1332,
-      "prompt_tokens": 954968,
-      "completion_tokens": 15654
+      "prompt_tokens": 945846,
+      "completion_tokens": 15851
     },
     "segment": {
       "calls": 3480,

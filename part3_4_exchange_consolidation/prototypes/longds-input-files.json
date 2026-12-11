@@ -1,0 +1,140 @@
+{
+  "revision": "6b448459c333ecc050a2e89fcc65c0e044d763ac",
+  "tasks": {
+    "netflix3": {
+      "task_id": "business/netflix_movies_and_tv_shows/task3",
+      "files": [
+        {
+          "name": "australia.csv",
+          "bytes": 3700,
+          "git_blob_sha1": "85b23d41b2fff6e953c3dd2f52934c8593fe06ef"
+        },
+        {
+          "name": "canada.csv",
+          "bytes": 3704,
+          "git_blob_sha1": "a840c4db494a1f91c97e60903b8cc0593ae56e53"
+        },
+        {
+          "name": "egypt.csv",
+          "bytes": 3601,
+          "git_blob_sha1": "010d03aec38807680a74ce5530ff32c637916aa7"
+        },
+        {
+          "name": "france.csv",
+          "bytes": 3704,
+          "git_blob_sha1": "6d8ec1fb16bea016dd6e5ccc9efa908022e80369"
+        },
+        {
+          "name": "hongkong.csv",
+          "bytes": 3658,
+          "git_blob_sha1": "33e6b29270358ef84b5c79f8e18f4d6f77cf61ae"
+        },
+        {
+          "name": "india.csv",
+          "bytes": 3623,
+          "git_blob_sha1": "462058317f8191c7de3610b76c98ea77eb327cf5"
+        },
+        {
+          "name": "japan.csv",
+          "bytes": 3673,
+          "git_blob_sha1": "6a9a87b345b8170e39d0c9df90dee4fedf124c61"
+        },
+        {
+          "name": "mexico.csv",
+          "bytes": 3704,
+          "git_blob_sha1": "6a1bbbf52fb50839e2402038b55ef7c869ac5c68"
+        },
+        {
+          "name": "multiTimeline.csv",
+          "bytes": 3711,
+          "git_blob_sha1": "61b0cbe7945a89f1c950f34ff63271ab61757f9d"
+        },
+        {
+          "name": "netflix_titles.csv",
+          "bytes": 3399671,
+          "git_blob_sha1": "b414ee9e71d22e0fa67642a719bca80de064cebc"
+        },
+        {
+          "name": "south_korea.csv",
+          "bytes": 3700,
+          "git_blob_sha1": "3930beedb6da9a99f03ccf6e3f750d2832dab591"
+        },
+        {
+          "name": "spain.csv",
+          "bytes": 3664,
+          "git_blob_sha1": "475215d4dd3f5b8e6c7df08c040ebdbaab5e9c9e"
+        },
+        {
+          "name": "taiwan.csv",
+          "bytes": 3651,
+          "git_blob_sha1": "82ed6284f447209f2bc96f4872169bfc54649384"
+        },
+        {
+          "name": "thailand.csv",
+          "bytes": 3589,
+          "git_blob_sha1": "b239b4933f2a6298f85d9700d70cbb523e0ca4b7"
+        },
+        {
+          "name": "turkey.csv",
+          "bytes": 3554,
+          "git_blob_sha1": "b27ffce71bd1c3a4e4b78b83d482721eefb86812"
+        },
+        {
+          "name": "uk.csv",
+          "bytes": 3712,
+          "git_blob_sha1": "8ffb43d0f10ee9cce06a95c28a4ff7e71f985d9a"
+        }
+      ]
+    },
+    "rankings3": {
+      "task_id": "education/world_university_rankings/task3",
+      "files": [
+        {
+          "name": "world-university-rankings/arwu_country_aliases.csv",
+          "bytes": 7774,
+          "git_blob_sha1": "37e55d1feae11ac2d81e7b420697eff6762661a0"
+        },
+        {
+          "name": "world-university-rankings/cwurData.csv",
+          "bytes": 186384,
+          "git_blob_sha1": "64934bce5dd5b70208dd80333b995d8a8781a9c2"
+        },
+        {
+          "name": "world-university-rankings/education_expenditure_supplementary_data.csv",
+          "bytes": 19750,
+          "git_blob_sha1": "c25f8edaf04282a83a2134dafabb39255f826d2a"
+        },
+        {
+          "name": "world-university-rankings/educational_attainment_supplementary_data.csv",
+          "bytes": 11130825,
+          "sha256": "093ca36d9666e29231320cc0788358cf0dffe1da4655773fa6fe54bb3eab55ba"
+        },
+        {
+          "name": "world-university-rankings/school_and_country_table.csv",
+          "bytes": 32241,
+          "git_blob_sha1": "614ef06fc4089087ec14f063d85adbd80df5d73b"
+        },
+        {
+          "name": "world-university-rankings/shanghaiData.csv",
+          "bytes": 361966,
+          "git_blob_sha1": "2cf7db8d7749dff15f352348db2d9b033afbd947"
+        },
+        {
+          "name": "world-university-rankings/timesData.csv",
+          "bytes": 268231,
+          "git_blob_sha1": "417a3b0b3c44c6e3a2f5d9c69152fe94c9b66da2"
+        }
+      ]
+    },
+    "restaurants2": {
+      "task_id": "business/nyc_restaurants_data_food_ordering_and_delivery/task2",
+      "files": [
+        {
+          "name": "food-ordering-and-delivery-app-dataset/food_order.csv",
+          "bytes": 123933,
+          "git_blob_sha1": "0a8f4302732cd1a71681985c0ce1d0543228a279"
+        }
+      ]
+    }
+  }
+}
