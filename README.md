@@ -34,29 +34,3 @@ python3 -m venv .venv && .venv/bin/pip install datasets huggingface_hub rank_bm2
 
 Each part's README says how to run it; the LLM experiments run on a free Colab T4 with the part's
 `notebooks/for_colab.ipynb` (Qwen2.5-7B-Instruct-AWQ served with vLLM).
-
-## TODO
-
-**Part 1: node representation (wrap-up)**
-- [ ] Replace `part1_node_representation/results/n1_granularity_mix_llm.{json,log}` with the rerun from Drive (the
-      committed files predate the TextTiling depth fix; the design doc already has the correct numbers)
-- [ ] Add a cross-dataset summary and a limitations list to the design doc (§6.9)
-- [x] N3 at full scale (50 questions; design doc §6.7)
-- [ ] Optional: LLM segmentation on LongMemEval-S (`--n-lme 10`; ~10k LLM calls for 40 questions)
-- [ ] Optional: N2 constraint pinning (`llm_role+pin`), which only runs together with LLM segmentation on LongMemEval
-
-**Part 2: ancestor retrieval**
-- [x] Bring ConPath back from `archive/` (English docs, shared `data/`)
-- [x] Add the proposal's traversal baselines: bounded traversal and full ancestry
-- [x] Colab run: QA for flat vs. graph retrieval and the LLM-built graph (results in `part2_ancestor_retrieval/docs/design.md` §5)
-- [ ] Optional: answer-aware edge construction (the LLM graph finds no more gold edges than title mentions)
-- [ ] GNN scoring: future work unless there is time to build training data
-
-**Baselines (proposal)**
-- [ ] Sliding window (easy to add to `part1_node_representation/noderep/retrieve.py`)
-- [ ] Rolling summary (needs an LLM)
-- [ ] G-Memory, Reflexion: full reimplementation; otherwise compare in related work only
-
-**Final deliverables**
-- [ ] Final presentation (5 min): fill the `TBD` placeholders on the results slides
-- [ ] Final report: explain changes from the proposal (MuSiQue instead of HotpotQA; what was not run)
