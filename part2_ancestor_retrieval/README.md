@@ -23,8 +23,10 @@ notebooks/
                   scripts/common.py, scripts/e1_context.py and the split, so edit the .py files, not the notebook
   for_colab_result.ipynb  the executed run with its outputs (written before the folder rename, so its paths are
                   /content/cs546/ancestor_retrieval)
-results/          e1_context_retrieval.* (local, no LLM); e1_context_qa.* (+ QA, Colab); e1_context_llm.* (+ LLM
-                  graph, Colab); retrieval_only/ = earlier E0–E3 runs; cache/ (git-ignored)
+results/          one file per script run (E1 runs have a .json and a .log; E0, E2 and E3 have a .json only):
+                  e0_diagnostics (E0), e1_context_retrieval (E1, no LLM), e1_context_qa (E1 + QA, Colab),
+                  e1_context_llm (E1 + QA + LLM-built graph, Colab), e2_ablation (E2), e3_noise (E3);
+                  cache/ (git-ignored)
 docs/design.md    design, results, findings
 ```
 
