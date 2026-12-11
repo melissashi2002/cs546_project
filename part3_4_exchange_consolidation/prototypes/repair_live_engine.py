@@ -2,7 +2,6 @@
 import hashlib
 from io import BytesIO
 import json
-from pathlib import Path
 from zipfile import ZipFile
 
 from prototypes.dag import Node, render_context

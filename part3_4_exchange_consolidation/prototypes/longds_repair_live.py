@@ -11,7 +11,6 @@ import sys
 from tempfile import TemporaryDirectory
 
 from prototypes.comem_pilot import LocalActor, OpenAIActor, TOKENS, settings
-from prototypes.files import write_json
 from prototypes.longds import RELEASE, REVISION
 from prototypes.longds_capture import bundle_inputs, prefix_prompts
 from prototypes.longds_inputs import DEFAULT_DIR, HERE, TASKS

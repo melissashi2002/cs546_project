@@ -1,0 +1,10 @@
+# Parts 1 and 2 (versions used for the reported runs).
+# Parts 3 and 4 need only the standard library to reproduce their results;
+# see part3_4_exchange_consolidation/requirements-live.txt for fresh model runs.
+datasets==5.1.0
+huggingface_hub==1.33.0
+numpy==2.4.6
+openai==3.31.0
+rank-bm25==0.2.2
+sentence-transformers==6.1.0
+tiktoken==0.14.0

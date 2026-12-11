@@ -12,7 +12,7 @@ import _path  # noqa: F401
 from noderep.data import RESULTS, load_musique_mix
 from noderep.experiment import NodeCache, prefetch_segmentation
 from noderep.retrieve import load_embedder
-from noderep.segment import Ctx, LLM_SEGMENTERS, boundary_quality
+from noderep.segment import Ctx, boundary_quality
 
 
 def evaluate(histories, seg, ctx):

@@ -6,7 +6,7 @@ import json
 import re
 
 from prototypes.comem_memory import ARMS, check_receipt, compact
-from prototypes.dag import MemoryDAG, Node, _rank
+from prototypes.dag import MemoryDAG, _rank
 from prototypes.subgraph import PathHandoff, merge_subgraph, select_paths
 from prototypes.worker_artifacts import WorkerArtifact, WorkerStep
 
